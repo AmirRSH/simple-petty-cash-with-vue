@@ -1,0 +1,99 @@
+{
+  "request": [
+    {
+      "id": "1",
+      "name": "Amir Ahmadi",
+      "userId": "User-101",
+      "amount": 250000,
+      "reason": "rent car",
+      "status": "pending",
+      "date": "2025-07-15T12:12:21.198Z"
+    },
+    {
+      "id": "2",
+      "name": "Sadegh Kapel",
+      "userId": "User-102",
+      "amount": 500000,
+      "reason": "Shopping",
+      "status": "pending",
+      "date": "2025-07-15T12:14:41.198Z"
+    },
+    {
+      "id": "3",
+      "name": "Reyhane hosseini",
+      "userId": "User-103",
+      "amount": 190000,
+      "reason": "buy Tee",
+      "status": "pending",
+      "date": "2025-06-15T12:14:31.198Z"
+    },
+    {
+      "id": "4fea",
+      "name": "Amir Ahmadi",
+      "userId": "User-101",
+      "amount": 7500,
+      "reason": "buy something",
+      "status": "approved",
+      "date": "2025-07-16T14:24:37.347Z"
+    },
+    {
+      "id": "1957",
+      "name": "Reyhane hosseini",
+      "userId": "User-103",
+      "amount": 4500,
+      "reason": "no reason",
+      "status": "reject",
+      "date": "2025-07-16T14:26:59.665Z"
+    },
+    {
+      "id": "e32f",
+      "name": "Reyhane hosseini",
+      "userId": "User-103",
+      "amount": 45000,
+      "reason": "no reason",
+      "status": "approved",
+      "date": "2025-07-16T14:27:56.588Z"
+    },
+    {
+      "id": "7912",
+      "name": "Amir Ahmadi",
+      "userId": "User-101",
+      "amount": 32000,
+      "reason": "clean office",
+      "status": "reject",
+      "date": "2025-07-19T11:35:00.916Z"
+    },
+    {
+      "id": "6621",
+      "name": "Reyhane hosseini",
+      "userId": "User-103",
+      "amount": 25500,
+      "reason": "buy chair",
+      "status": "approved",
+      "date": "2025-07-19T13:15:06.152Z"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "name": "Reyhane hosseini",
+      "userId": "User-103",
+      "totalApprovedAmount": 29500,
+      "totalSpend": 3500
+    },
+    {
+      "id": "2",
+      "name": "Sadegh Kapel",
+      "userId": "User-102",
+      "totalApprovedAmount": 10000,
+      "totalSpend": 6500
+    },
+    {
+      "id": "3",
+      "name": "Amir Ahmadi",
+      "userId": "User-101",
+      "totalApprovedAmount": 44500,
+      "totalSpend": 11950
+    }
+  ]
+}

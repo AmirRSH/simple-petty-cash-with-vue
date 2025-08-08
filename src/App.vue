@@ -1,9 +1,13 @@
 <template>
   <nav>
-    <router-link to="/">Home</router-link> |
-    <router-link to="/about">About</router-link>
+    <router-link to="/" >Send Request</router-link> |
+    <router-link to="/GetRequest">Get Request</router-link> |
+    <router-link to="/spendMoney">Buy</router-link> |
+    <router-link to="/chartPage">chart</router-link>
+
   </nav>
   <router-view/>
+
 </template>
 
 <style>
@@ -14,17 +18,23 @@
   text-align: center;
   color: #2c3e50;
 }
-
+*{
+  margin: 0;
+  padding: 0;
+}
+body{
+  background-color: wheat;
+}
 nav {
   padding: 30px;
 }
 
 nav a {
   font-weight: bold;
-  color: #2c3e50;
+  color: #d37b32ea;
 }
 
 nav a.router-link-exact-active {
-  color: #42b983;
+  color: #884610ea;
 }
 </style>
